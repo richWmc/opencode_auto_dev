@@ -1,8 +1,8 @@
-# Auto_2.0 · a four-role AI dev team for OpenCode
+# opencode-pitcrew · an AI pit crew for OpenCode
 
 [中文说明](README.zh-CN.md) · [MIT](LICENSE) · needs [OpenCode](https://opencode.ai) + [GitHub CLI](https://cli.github.com)
 
-> Describe a task. It plans, writes the code test-first, runs your test / build gates, opens a PR, gets it reviewed by an independent agent, fixes what the reviewer flags — and **stops with the PR ready for you to merge.** It never merges.
+> Describe a task. It plans, writes the code test-first, runs your test / build gates, opens a PR, gets it reviewed by an independent agent, fixes what the reviewer flags — and **stops with the PR ready for you to merge.** Your AI pit crew: it gets the PR race-ready, you take the last lap. It never merges.
 
 ```mermaid
 flowchart LR
@@ -42,8 +42,8 @@ Most "autonomous dev" setups are one long prompt that *asks* the model to behave
 You need [OpenCode](https://opencode.ai) and [`gh`](https://cli.github.com) logged in (`gh auth login`). Written for OpenCode 2.6 / gh ≥ 2.60; the `gh` channel (PR creation, verdict posting, verdict read-back) was exercised against GitHub on gh 2.63.
 
 ```bash
-git clone --depth 1 https://github.com/richWmc/opencode_auto_dev.git /tmp/opencode_auto_dev
-mkdir -p ~/.config/opencode/agents && cp /tmp/opencode_auto_dev/agents/*.md ~/.config/opencode/agents/
+git clone --depth 1 https://github.com/richWmc/opencode-pitcrew.git /tmp/opencode-pitcrew
+mkdir -p ~/.config/opencode/agents && cp /tmp/opencode-pitcrew/agents/*.md ~/.config/opencode/agents/
 cd your-repo && opencode   # switch to the Auto_2.0 agent (Tab) and describe the task
 ```
 

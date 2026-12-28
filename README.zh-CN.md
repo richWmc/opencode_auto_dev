@@ -1,8 +1,8 @@
-# Auto_2.0 · 给 OpenCode 用的四角色 AI 开发小组
+# opencode-pitcrew · 给 OpenCode 用的 AI 维修站团队
 
 [English](README.md) · [MIT](LICENSE) · 需要 [OpenCode](https://opencode.ai) + [GitHub CLI](https://cli.github.com)
 
-> 说一个任务。它定计划、先写测试再写代码、跑你的测试/构建门槛、开 PR、让一个独立的 agent 审核、按审核意见修到通过——然后**停在「PR 就绪，等你合并」**。它从不合并。
+> 说一个任务。它定计划、先写测试再写代码、跑你的测试/构建门槛、开 PR、让一个独立的 agent 审核、按审核意见修到通过——然后**停在「PR 就绪，等你合并」**。它是你的 AI 维修站团队：把 PR 调到能上场，最后一圈你来开。它从不合并。
 
 ```mermaid
 flowchart LR
@@ -42,8 +42,8 @@ flowchart LR
 需要 [OpenCode](https://opencode.ai) 和已登录的 [`gh`](https://cli.github.com)（`gh auth login`）。面向 OpenCode 2.6 / gh ≥ 2.60；`gh` 通道（建 PR、贴结论、读回结论）已在 gh 2.63 上对 GitHub 实测。
 
 ```bash
-git clone --depth 1 https://github.com/richWmc/opencode_auto_dev.git /tmp/opencode_auto_dev
-mkdir -p ~/.config/opencode/agents && cp /tmp/opencode_auto_dev/agents/*.md ~/.config/opencode/agents/
+git clone --depth 1 https://github.com/richWmc/opencode-pitcrew.git /tmp/opencode-pitcrew
+mkdir -p ~/.config/opencode/agents && cp /tmp/opencode-pitcrew/agents/*.md ~/.config/opencode/agents/
 cd your-repo && opencode   # 切到 Auto_2.0 agent（Tab），描述任务
 ```
 
