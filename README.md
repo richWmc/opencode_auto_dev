@@ -39,7 +39,7 @@ Most "autonomous dev" setups are one long prompt that *asks* the model to behave
 
 ## Quick start
 
-You need [OpenCode](https://opencode.ai) and [`gh`](https://cli.github.com) logged in (`gh auth login`). Written for OpenCode 2.6 / gh ≥ 2.60; the `gh` channel (PR creation, verdict posting, verdict read-back) was exercised against GitHub on gh 2.63.
+You need [OpenCode](https://opencode.ai) and [`gh`](https://cli.github.com) logged in (`gh auth login`). Written for OpenCode 2.6 / gh ≥ 2.60. The small-task lane — plan, TDD, gate, PR, independent review, APPROVE, stop — has been run end-to-end on a real GitHub repo with these exact files (OpenCode 2.6.7, gh 2.63.2).
 
 ```bash
 git clone --depth 1 https://github.com/richWmc/opencode-pitcrew.git /tmp/opencode-pitcrew

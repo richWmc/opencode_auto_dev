@@ -39,7 +39,7 @@ flowchart LR
 
 ## 快速开始
 
-需要 [OpenCode](https://opencode.ai) 和已登录的 [`gh`](https://cli.github.com)（`gh auth login`）。面向 OpenCode 2.6 / gh ≥ 2.60；`gh` 通道（建 PR、贴结论、读回结论）已在 gh 2.63 上对 GitHub 实测。
+需要 [OpenCode](https://opencode.ai) 和已登录的 [`gh`](https://cli.github.com)（`gh auth login`）。面向 OpenCode 2.6 / gh ≥ 2.60。小任务快车道——计划、TDD、门槛、PR、独立审核、APPROVE、停下——已用仓库里这几个文件在一个真实 GitHub 仓库上完整跑通（OpenCode 2.6.7，gh 2.63.2）。
 
 ```bash
 git clone --depth 1 https://github.com/richWmc/opencode-pitcrew.git /tmp/opencode-pitcrew
