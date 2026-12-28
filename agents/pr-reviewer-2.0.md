@@ -76,7 +76,7 @@ permissions:
 - `bot`——环境里有第二个 GitHub 账号的 token，发**正式审核**，PR 上出现 ✅ / ❌：
   - APPROVE → `GH_TOKEN="$AUTO_DEV_BOT_TOKEN" gh pr review <N> --approve --body-file /tmp/opencode-review-<N>.md`
   - REQUEST_CHANGES → `GH_TOKEN="$AUTO_DEV_BOT_TOKEN" gh pr review <N> --request-changes --body-file /tmp/opencode-review-<N>.md`
-  - GitHub 不允许作者审核自己的 PR，用当前账号发正式审核会 422；bot 方式失败就退回 comment 方式，并在回报里说明。
+  - GitHub 不允许作者审核自己的 PR（报错 `Can not approve your own pull request`）；bot 方式失败就退回 comment 方式，并在回报里说明。
 - `comment`——发普通评论：`gh pr comment <N> --body-file /tmp/opencode-review-<N>.md`。
   PR 上没有正式的 ✅ / ❌，但结论行照样能被机器读取。
 
